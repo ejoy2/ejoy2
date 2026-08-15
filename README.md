@@ -55,20 +55,14 @@ As a **Senior Mobile Developer** with a deep specialization in **Flutter and Dar
 ### 📈 GitHub Analytics
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=ejoy2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4AB&icon_color=00B4AB" alt="GitHub Stats" />
-      </td>
-      <td align="center" width="50%">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=ejoy2&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4AB&fire=00B4AB&currStreakLabel=00B4AB" alt="GitHub Streak" />
-      </td>
-    </tr>
-  </table>
-</div>
+  
+  [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ejoy2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4AB&icon_color=00B4AB)](https://github.com/ejoy2)
+  [![GitHub Streak](https://streak-stats.demolab.com/?user=ejoy2&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4AB&fire=00B4AB&currStreakLabel=00B4AB)](https://github.com/ejoy2)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ejoy2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4AB" alt="Top Languages" />
+  <br>
+  
+  [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ejoy2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4AB)](https://github.com/ejoy2)
+
 </div>
 
 ---
