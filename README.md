@@ -56,9 +56,9 @@ As a **Senior Mobile Developer** with a deep specialization in **Flutter and Dar
 
 <div align="center">
   
-  [![GitHub Stats](https://github-readme-stats-ten-rose.vercel.app/api?username=ejoy2&show_icons=true&theme=radical&hide_border=true)](https://github.com/ejoy2)
+  [![GitHub Stats](https://github-readme-stats-ten-rose.vercel.app/api?username=ejoy2&show_icons=true&theme=radical&hide_border=true&count_private=true)](https://github.com/ejoy2)
   <br><br>
-  [![Top Languages](https://github-readme-stats-ten-rose.vercel.app/api/top-langs/?username=ejoy2&layout=compact&theme=radical&hide_border=true)](https://github.com/ejoy2)
+  [![Top Languages](https://github-readme-stats-ten-rose.vercel.app/api/top-langs/?username=ejoy2&layout=compact&theme=radical&hide_border=true&count_private=true)](https://github.com/ejoy2)
 
 </div>
 
