@@ -50,31 +50,7 @@ As a **Senior Mobile Developer** with a deep specialization in **Flutter and Dar
   <a href="https://github.com" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman" alt="Tools" /></a>
 </p>
 
----
 
-### 📈 GitHub Analytics
-
-<div align="center">
-  
-  [![GitHub Stats](https://github-readme-stats-ten-rose.vercel.app/api?username=ejoy2&show_icons=true&theme=radical&hide_border=true&count_private=true)](https://github.com/ejoy2)
-  <br><br>
-  [![Top Languages](https://github-readme-stats-ten-rose.vercel.app/api/top-langs/?username=ejoy2&layout=compact&theme=radical&hide_border=true&count_private=true)](https://github.com/ejoy2)
-
-</div>
-
----
-
-### ⚡ Recent GitHub Activity
-
-<!-- 
-You can use a GitHub Action like 'readme-scribe' or 'github-activity-readme' 
-to automatically populate your latest contributions here!
--->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ejoy2&bg_color=0D1117&color=00B4AB&line=00B4AB&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
-<br>
 
 <div align="center">
   <i>"Any fool can write code that a computer can understand. Good programmers write code that humans can understand." — Martin Fowler</i>
