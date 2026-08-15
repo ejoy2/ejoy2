@@ -42,7 +42,7 @@ As a **Senior Mobile Developer** with a deep specialization in **Flutter and Dar
 
 **Backend & Cloud Services**
 <p align="left">
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=firebase,gcp,nodejs,mongodb" alt="Backend" /></a>
+  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=firebase,gcp,nodejs,mongodb,supabase" alt="Backend" /></a>
 </p>
 
 **Tools & Workflow**
