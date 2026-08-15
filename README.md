@@ -37,7 +37,7 @@ As a **Senior Mobile Developer** with a deep specialization in **Flutter and Dar
 
 **Languages & Frameworks**
 <p align="left">
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=flutter,dart,swift,kotlin" alt="Flutter & Mobile" /></a>
+  <a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=flutter,dart,swift,kotlin,python" alt="Flutter & Mobile" /></a>
 </p>
 
 **Backend & Cloud Services**
