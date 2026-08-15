@@ -11,7 +11,6 @@
     <a href="mailto:hassan.atheer.dev@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-  
     <a href="https://instagram.com/hasan.devs">
       <img src="https://img.shields.io/badge/Instagram-hasan.devs-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
