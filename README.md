@@ -55,7 +55,8 @@ As a **Senior Mobile Developer** with a deep specialization in **Flutter and Dar
 ### 📈 GitHub Analytics
 
 <div align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" />
+  <img height="195" src="./github-stats.svg" alt="Hasan's GitHub Stats" />
+  <img height="195" src="./github-langs.svg" alt="Most Used Languages" />
 </div>
 
 ---
