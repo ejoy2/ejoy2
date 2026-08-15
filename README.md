@@ -55,8 +55,11 @@ As a **Senior Mobile Developer** with a deep specialization in **Flutter and Dar
 ### 📈 GitHub Analytics
 
 <div align="center">
-  <img height="195" src="./github-stats.svg" alt="Hasan's GitHub Stats" />
-  <img height="195" src="./github-langs.svg" alt="Most Used Languages" />
+  
+  [![GitHub Stats](https://github-readme-stats-ten-rose.vercel.app/api?username=ejoy2&show_icons=true&theme=radical&hide_border=true)](https://github.com/ejoy2)
+  <br><br>
+  [![Top Languages](https://github-readme-stats-ten-rose.vercel.app/api/top-langs/?username=ejoy2&layout=compact&theme=radical&hide_border=true)](https://github.com/ejoy2)
+
 </div>
 
 ---
